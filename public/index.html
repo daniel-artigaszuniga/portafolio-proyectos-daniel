@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Artigas | Portafolio Full Stack</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+</head>
+
+<body>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <nav class="nav" id="navbar">
+    <div class="nav__inner container">
+      <a href="#home" class="nav__logo">DANIEL <span>ARTIGAS</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" class="nav__link active">Inicio</a></li>
+        <li><a href="#about" class="nav__link">Sobre mí</a></li>
+        <li><a href="#projects" class="nav__link">Proyectos</a></li>
+        <li><a href="#contact" class="nav__link">Contacto</a></li>
+      </ul>
+      <a href="#" class="btn btn--resume">Currículum</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero__glow hero__glow--left" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--right" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__badge">
+          <span>FRONTEND · BACKEND · NODE.JS</span>
+        </div>
+        <h1 class="hero__headline">
+          <span class="hero__subtitle">Hola, soy Daniel Artigas.</span><br />
+          <span class="hero__gradient">Desarrollador Full Stack JavaScript.</span>
+        </h1>
+        <p class="hero__description">
+          Estudiante de Desarrollo Full Stack JavaScript, enfocado en crear proyectos funcionales,
+          seguir aprendiendo y transformar ideas en soluciones reales a través del código.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">
+            Ver Proyectos
+            <span class="material-symbols-outlined">arrow_outward</span>
+          </a>
+          <a href="#contact" class="btn btn--ghost">Contáctame</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://github.com/daniel-artigaszuniga" target="_blank" rel="noopener" class="social-link"
+            aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+            <span>github.com/daniel-artigaszuniga</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__text">
+          <h2 class="about__title">
+            <span class="about__title-line" aria-hidden="true"></span>
+            Mi Identidad como Dev
+          </h2>
+          <div class="about__body">
+            <p>
+              Estoy formándome en desarrollo Full Stack y disfruto mucho el proceso de aprender,
+              practicar y transformar una idea en un proyecto real. Me interesa comprender cómo se conecta todo:
+              desde la interfaz que usa una persona hasta la lógica y los datos que hacen que una aplicación funcione.
+            </p>
+            <p>
+              Aunque sigo en etapa de formación, he avanzado con esfuerzo, curiosidad y muchas ganas de crecer.
+              Cada proyecto me permite aprender algo nuevo, fortalecer mis habilidades y ganar más confianza.
+              Busco seguir desarrollándome profesionalmente, aportar con compromiso y continuar aprendiendo en nuevos desafíos.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-card--cyan">
+            <i class="devicon-nodejs-plain colored bento-icon"></i>
+            <h3 class="bento-title">Node.js</h3>
+            <p class="bento-label">Arquitectura Backend</p>
+          </div>
+          <div class="bento-card bento-card--purple">
+            <i class="devicon-express-original bento-icon"></i>
+            <h3 class="bento-title">Express</h3>
+            <p class="bento-label">Framework Backend</p>
+          </div>
+          <div class="bento-card bento-card--pink">
+            <i class="devicon-postgresql-plain colored bento-icon"></i>
+            <h3 class="bento-title">PostgreSQL</h3>
+            <p class="bento-label">Base de Datos</p>
+          </div>
+          <div class="bento-card bento-card--dim">
+            <i class="devicon-javascript-plain colored bento-icon"></i>
+            <h3 class="bento-title">JavaScript</h3>
+            <p class="bento-label">Lenguaje Principal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="projects__header">
+          <div>
+            <h2 class="section-title">Proyectos Desarrollados</h2>
+            <p class="section-subtitle">Una selección de soluciones técnicas construidas con el stack completo de JavaScript.</p>
+          </div>
+        </div>
+
+        <div class="projects__grid">
+
+          <article class="project-card" data-reveal>
+            <div class="project-card__thumb project-card__thumb--img">
+              <img src="images/portada-gestion-tareas.png" alt="Kanban Pro app" class="project-card__img" />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Kanban Pro</h3>
+              <p class="project-card__desc">
+                Aplicación Full Stack para la gestión de tareas, con autenticación de usuarios,
+                creación, edición y eliminación de actividades. La información se almacena en PostgreSQL
+                y el proyecto fue desarrollado para integrar frontend, backend y base de datos en una solución completa.
+              </p>
+              <div class="project-card__actions">
+                <a href="https://github.com/daniel-artigaszuniga/EFM8-KANBAN-PRO" target="_blank" rel="noopener" class="btn btn--secondary btn--sm">Ver Proyecto</a>
+                <a href="https://github.com/daniel-artigaszuniga/EFM8-KANBAN-PRO" target="_blank" rel="noopener"
+                  class="btn btn--outline btn--sm">Ver Código</a>
+              </div>
+              <div class="project-card__tech">
+                <div class="tech-icon-item">
+                  <i class="devicon-html5-plain colored" title="HTML5"></i>
+                  <span>HTML5</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-css3-plain colored" title="CSS3"></i>
+                  <span>CSS3</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+                  <span>JavaScript</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-nodejs-plain colored" title="Node.js"></i>
+                  <span>Node.js</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-express-original" title="Express.js"></i>
+                  <span>Express</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-postgresql-plain colored" title="PostgreSQL"></i>
+                  <span>PostgreSQL</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-tailwindcss-plain colored" title="Tailwind CSS"></i>
+                  <span>Tailwind</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-postman-plain colored" title="Postman"></i>
+                  <span>Postman</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-github-original" title="GitHub"></i>
+                  <span>GitHub</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-git-plain colored" title="Git"></i>
+                  <span>Git</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-npm-original-wordmark colored" title="npm"></i>
+                  <span>npm</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-vercel-original" title="Vercel"></i>
+                  <span>Vercel</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-card__thumb project-card__thumb--img">
+              <img src="images/buscador-de-recetas.bmp" alt="Buscador de Recetas app" class="project-card__img" />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Buscador de Recetas</h3>
+              <p class="project-card__desc">
+                Aplicación web para buscar recetas a partir de ingredientes. Permite explorar opciones,
+                visualizar ingredientes y revisar instrucciones de preparación de forma clara e interactiva,
+                consumiendo datos desde una API externa.
+              </p>
+              <div class="project-card__actions">
+                <a href="https://daniel-artigaszuniga.github.io/buscador-de-recetas/" target="_blank" rel="noopener"
+                  class="btn btn--primary btn--sm">Ver Demo</a>
+                <a href="https://github.com/daniel-artigaszuniga/buscador-de-recetas" target="_blank" rel="noopener"
+                  class="btn btn--outline btn--sm">Ver Código</a>
+              </div>
+              <div class="project-card__tech">
+                <div class="tech-icon-item">
+                  <i class="devicon-html5-plain colored" title="HTML5"></i>
+                  <span>HTML5</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-css3-plain colored" title="CSS3"></i>
+                  <span>CSS3</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+                  <span>JavaScript</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-bootstrap-plain colored" title="Bootstrap"></i>
+                  <span>Bootstrap</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-jquery-plain colored" title="jQuery"></i>
+                  <span>jQuery</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--wide" data-reveal>
+            <div class="project-card__thumb project-card__thumb--img">
+              <img src="images/portada portafolio DAZ.bmp" alt="Portafolio Personal" class="project-card__img" />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Portafolio Personal</h3>
+              <p class="project-card__desc">
+                Sitio web personal desarrollado para presentar mis proyectos, tecnologías y formas de contacto
+                en un formato profesional. Incluye diseño responsive, identidad visual propia y despliegue en Vercel.
+              </p>
+              <div class="project-card__actions">
+                <a href="https://portafolio-proyectos-gamma.vercel.app" target="_blank" rel="noopener"
+                  class="btn btn--primary btn--sm">Ver Demo</a>
+                <a href="https://github.com/daniel-artigaszuniga/mi-portafolio-html" target="_blank" rel="noopener"
+                  class="btn btn--outline btn--sm">Ver Código</a>
+              </div>
+              <div class="project-card__tech">
+                <div class="tech-icon-item">
+                  <i class="devicon-html5-plain colored" title="HTML5"></i>
+                  <span>HTML5</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-css3-plain colored" title="CSS3"></i>
+                  <span>CSS3</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+                  <span>JavaScript</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-nodejs-plain colored" title="Node.js"></i>
+                  <span>Node.js</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-express-original" title="Express"></i>
+                  <span>Express</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-npm-original-wordmark colored" title="npm"></i>
+                  <span>npm</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-git-plain colored" title="Git"></i>
+                  <span>Git</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-github-original" title="GitHub"></i>
+                  <span>GitHub</span>
+                </div>
+                <div class="tech-icon-item">
+                  <i class="devicon-vercel-original" title="Vercel"></i>
+                  <span>Vercel</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__panel glass-panel">
+          <div class="contact__header">
+            <h2 class="section-title">Iniciemos la Conexión</h2>
+            <p class="section-subtitle">¿Listo para construir tu próxima plataforma de alto rendimiento? Escríbeme.</p>
+          </div>
+          <div class="contact__grid">
+            <div class="contact__info">
+              <div class="contact__item">
+                <div class="contact__icon-wrap contact__icon-wrap--cyan">
+                  <span class="material-symbols-outlined">alternate_email</span>
+                </div>
+                <div>
+                  <p class="contact__label">Correo</p>
+                  <p class="contact__value">daniel.artigas.zuniga@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact__item">
+                <div class="contact__icon-wrap contact__icon-wrap--purple">
+                  <span class="material-symbols-outlined">terminal</span>
+                </div>
+                <div>
+                  <p class="contact__label">GitHub</p>
+                  <p class="contact__value">github.com/daniel-artigaszuniga</p>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact__form" id="contactForm" action="https://formspree.io/f/xpqoyjez" method="POST">
+              <div class="form-row">
+                <div class="form-field">
+                  <label class="form-label" for="fname">Nombre completo</label>
+                  <input class="form-input" type="text" id="fname" name="nombre" placeholder="Juan Pérez" required />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="subject">Asunto</label>
+                  <input class="form-input" type="text" id="subject" name="asunto" placeholder="Nuevo proyecto"
+                    required />
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="message">Mensaje</label>
+                <textarea class="form-input form-textarea" id="message" name="mensaje" rows="4"
+                  placeholder="¿Cómo podemos colaborar?" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--send">Enviar Mensaje</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">DANIEL <span>ARTIGAS</span></div>
+      <p class="footer__copy">© 2026 Daniel Artigas. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
